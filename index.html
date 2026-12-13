@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>My Tasks</h1>
+    <p id="progress-text"></p>
+    <progress id="progress-bar" value="0" max="1"></progress>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="What do you need to do?" aria-label="Task name" required>
+      <label>Due date <input id="due-input" type="date"></label>
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="task-list"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
